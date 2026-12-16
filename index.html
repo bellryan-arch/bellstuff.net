@@ -284,6 +284,10 @@
     margin-top: 5px;
   }
 
+  @media (max-width: 340px) {
+    .plate-wrap { padding-inline: 18px; margin-inline: 0; }
+  }
+
   @media (max-width: 560px) {
     .tags { gap: 26px; margin-top: 36px; }
     .tag-card { width: 130px; padding: 20px 12px 16px; }
@@ -306,6 +310,8 @@
     border-bottom: 1px solid rgba(201,161,90,0.35);
     transition: color 0.2s ease, border-color 0.2s ease;
   }
+
+  .contact a:focus-visible { outline: 2px solid var(--brass-bright); outline-offset: 4px; }
 
   .contact a:hover {
     color: var(--brass-bright);
@@ -333,9 +339,9 @@
 </head>
 <body>
 
-  <div class="pegboard" id="pegboard"></div>
+  <div class="pegboard" id="pegboard" aria-hidden="true"></div>
 
-  <div class="plate-wrap">
+  <header class="plate-wrap">
     <div class="sweep"></div>
     <span class="screw tl"></span>
     <span class="screw tr"></span>
@@ -347,14 +353,15 @@
     <p class="tagline">Choose a learning activity or family tool to get started.</p>
     <div class="divider"></div>
     <div class="status"><span class="dot"></span>Lights are on</div>
-  </div>
+  </header>
 
-  <div class="tags">
-    <a class="tag" href="https://homework.bellstuff.net" target="_blank" rel="noopener">
+  <main>
+  <nav class="tags" aria-label="Learning activities and family tools">
+    <a class="tag" href="https://homework.bellstuff.net">
       <div class="tag-hook"></div>
       <div class="tag-string"></div>
       <div class="tag-card">
-        <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <svg aria-hidden="true" width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
           <path d="M6 11L20 6L34 11L20 16L6 11Z" stroke="#C9A15A" stroke-width="1.6" stroke-linejoin="round"/>
           <path d="M12 14.5V23C12 23 14.5 26 20 26C25.5 26 28 23 28 23V14.5" stroke="#C9A15A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
           <path d="M33 12V21" stroke="#E9E5DA" stroke-width="1.6" stroke-linecap="round"/>
@@ -365,7 +372,7 @@
       </div>
     </a>
 
-    <a class="tag" href="https://homework.bellstuff.net/asl/" target="_blank" rel="noopener">
+    <a class="tag" href="https://homework.bellstuff.net/asl/">
       <div class="tag-hook"></div>
       <div class="tag-string"></div>
       <div class="tag-card">
@@ -375,7 +382,7 @@
       </div>
     </a>
 
-    <a class="tag" href="https://homework.bellstuff.net/english/" target="_blank" rel="noopener">
+    <a class="tag" href="https://homework.bellstuff.net/english/">
       <div class="tag-hook"></div>
       <div class="tag-string"></div>
       <div class="tag-card">
@@ -389,11 +396,11 @@
       </div>
     </a>
 
-    <a class="tag" href="https://chores.bellstuff.net" target="_blank" rel="noopener">
+    <a class="tag" href="https://chores.bellstuff.net">
       <div class="tag-hook"></div>
       <div class="tag-string"></div>
       <div class="tag-card">
-        <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <svg aria-hidden="true" width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
           <path d="M20 5L32 10.5V20.2C32 27.4 27 32.4 20 35C13 32.4 8 27.4 8 20.2V10.5L20 5Z" stroke="#C9A15A" stroke-width="1.6" stroke-linejoin="round"/>
           <path d="M14.5 19.5L18.3 23.5L26 15" stroke="#E9E5DA" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
         </svg>
@@ -401,9 +408,10 @@
         <div class="tag-sub">family missions</div>
       </div>
     </a>
-  </div>
+  </nav>
+  </main>
 
-  <p class="contact">Interested in one of these? <a href="mailto:bell.ryan@gmail.com">bell.ryan@gmail.com</a></p>
+  <footer><p class="contact">Interested in one of these? <a href="mailto:bell.ryan@gmail.com">bell.ryan@gmail.com</a></p></footer>
 
   <a class="visit-counter" href="https://hits.sh/bellstuff.net/" target="_blank" rel="noopener">
     <img src="https://hits.sh/bellstuff.net.svg?style=flat-square&label=visits&color=1e222b&labelColor=14171d&extraCount=0" alt="visit count" />
